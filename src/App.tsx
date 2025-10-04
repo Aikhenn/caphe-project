@@ -5,8 +5,9 @@ function App() {
 
   return (
     <>
-      <header>
-      </header>
+      <div className='w-screen bg-red-200 font-bold'>
+        test
+      </div>
     </>
   )
 }
